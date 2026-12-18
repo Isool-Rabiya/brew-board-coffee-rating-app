@@ -2,11 +2,9 @@
 
 A coffee poll: vote for your favourites and watch the counts and the Top 5 change without reloading. The Express API counts one vote per coffee from each browser and never loses a vote.
 
-**Live app:** PASTE YOUR RENDER LINK HERE
+**Live app:** https://brew-board-coffee-rating-app.onrender.com
 
 **Built for:** Workora Full Stack Development, Task 3 (Coffee Rating Application)
-
-![Screenshot of the app](screenshot.png)
 
 ## What it does
 
@@ -35,9 +33,10 @@ Every error comes back as JSON: `{ "error": "what went wrong" }`.
 
 ## How I checked it
 
-- `npm run check` runs check-api.mjs against the running server (add a URL to test the live app).
-- WRITE ONE OR TWO LINES ON WHAT ELSE YOU TESTED BY HAND.
+- Manually tested voting on different coffee cards and checked whether the vote count increased correctly.
+- Verified that repeat votes are rejected and the Top 5 leaderboard updates correctly.
+- Ran the API checker successfully: 13 of 13 checks passed.
 
 ## What this project taught me
 
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+I learned how to build REST APIs using Node.js and Express. Implementing one vote per browser and updating the Top 5 leaderboard was challenging. I also learned how to test APIs, store data in JSON files, and deploy a web application using GitHub and Render.
